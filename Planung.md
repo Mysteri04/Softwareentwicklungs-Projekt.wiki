@@ -35,7 +35,8 @@ Ziel ist es, redundante Dateien zuverlässig zu identifizieren und dem Nutzer di
 ---
 
 ## Verwendete Bibliotheken (voraussichtlich)
-´´´csharp
+
+```csharp
 using System;                          // Grundfunktionen
 using System.IO;                       // Datei- und Verzeichnisoperationen
 using System.Collections.Generic;      // Listen, Dictionary etc.
