@@ -35,7 +35,7 @@ Ziel ist es, redundante Dateien zuverlässig zu identifizieren und dem Nutzer di
 ---
 
 ## Verwendete Bibliotheken (voraussichtlich)
-
+´´´csharp
 using System;                          // Grundfunktionen
 using System.IO;                       // Datei- und Verzeichnisoperationen
 using System.Collections.Generic;      // Listen, Dictionary etc.
@@ -44,13 +44,3 @@ using System.Text;                     // Textverarbeitung
 using System.Diagnostics;              // Debugging / Zeitmessung
 using System.Windows.Forms;            // GUI-Komponenten
 using System.Drawing;                  // Farben, Icons, Fonts
-
----
-
-# Verwendete Technologien
-
-- **Programmiersprache:** C#
-- **Framework:** .NET (Windows Desktop App)
-- **Benutzeroberfläche:** Windows Forms
-- **Hashverfahren:** SHA-256 (`System.Security.Cryptography`)
-- **IDE:** Visual Studio 2022
