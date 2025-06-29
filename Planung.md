@@ -13,7 +13,7 @@ Ziel ist es, redundante Dateien zuverlässig zu identifizieren und dem Nutzer di
 - Rekursive Durchsuchung aller Unterordner
 - Dateivergleich über Hashwerte (SHA-256)
 - Strukturierte Anzeige gefundener Duplikate
--Optionale Verwaltung (Löschen oder Verschieben) der Duplikate
+- Optionale Verwaltung (Löschen oder Verschieben) der Duplikate
 
 ---
 
