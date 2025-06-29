@@ -1,13 +1,13 @@
 Das Programm durchsucht ein gewähltes Verzeichnis rekursiv, berechnet Hashwerte der Dateien und erkennt Duplikate anhand ihres Inhalts.
 
-**Funktionen:<br>** 
+#**Funktionen:<br>** 
 -Auswahl eines Stammverzeichnisses<br>
 -Rekursive Durchsuchung aller Unterordner<br>
 -Dateivergleich über Hashwerte (SHA-256)<br>
 -Strukturierte Anzeige doppelter Dateien<br>
 -Möglichkeit zur Löschung oder zum Verschieben von Duplikaten<br>
 
-**Team & Aufgabenverteilung**<br>
+#**Team & Aufgabenverteilung**<br>
 **Person A:**<br>
 -Zugriff auf Dateisystem & Verzeichnisstruktur (System.IO)<br>
 -Hash-Logik zur Erkennung von Duplikaten (SHA256)<br>
@@ -19,7 +19,7 @@ Das Programm durchsucht ein gewähltes Verzeichnis rekursiv, berechnet Hashwerte
 -Anzeige der Duplikate in einer Listenansicht<br>
 (-Optionale Funktionen wie Löschen/Verschieben)<br>
 <br>
-**Nötige Bibliotheken(Voraussichtlich):**<br>
+#**Nötige Bibliotheken(Voraussichtlich):**<br>
 -using System;                               // Grundfunktionen<br>
 -using System.IO;                            // Datei- und Verzeichnisoperationen<br>
 -using System.Collections.Generic;           // Listen, Dictionary, etc.<br>
