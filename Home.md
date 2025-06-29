@@ -8,7 +8,7 @@ Das Programm durchsucht ein gewähltes Verzeichnis rekursiv, berechnet Hashwerte
 -Möglichkeit zur Löschung oder zum Verschieben von Duplikaten<br>
 
 **Team & Aufgabenverteilung**<br>
-Person A:<br>
+**Person A:**<br>
 -Zugriff auf Dateisystem & Verzeichnisstruktur (System.IO)<br>
 -Hash-Logik zur Erkennung von Duplikaten (SHA256)<br>
 -Datenstrukturen für Vergleich und Speicherung<br><br>
