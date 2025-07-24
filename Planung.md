@@ -19,13 +19,13 @@ Ziel ist es, redundante Dateien zuverlässig zu identifizieren und dem Nutzer di
 
 ## Team und Aufgabenverteilung
 
-**Person A**
+**Josef**
 
 - Zugriff auf Dateisystem & Verzeichnisstruktur (`System.IO`)
 - Hash-Logik zur Erkennung von Duplikaten (`SHA256`)
 - Datenstrukturen für Vergleich und Speicherung
 
-**Person B**
+**Tristan**
 
 - Entwicklung der Benutzeroberfläche (Windows Forms)
 - Dateiauswahl mit `FolderBrowserDialog`
