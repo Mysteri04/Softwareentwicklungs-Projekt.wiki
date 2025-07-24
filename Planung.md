@@ -34,14 +34,12 @@ Ziel ist es, redundante Dateien zuverlässig zu identifizieren und dem Nutzer di
 
 ---
 
-## Verwendete Bibliotheken (voraussichtlich)
+## Verwendete Bibliotheken
 
 ```csharp
 using System;                          // Grundfunktionen
 using System.IO;                       // Datei- und Verzeichnisoperationen
 using System.Collections.Generic;      // Listen, Dictionary etc.
 using System.Security.Cryptography;    // SHA-256 Hashing
-using System.Text;                     // Textverarbeitung
-using System.Diagnostics;              // Debugging / Zeitmessung
 using System.Windows.Forms;            // GUI-Komponenten
 using System.Drawing;                  // Farben, Icons, Fonts
